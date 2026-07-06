@@ -1,7 +1,7 @@
 {
     "usuario":"Juan Perez",
     "pais":"Bolivia",
-    "activo":True,
+    "activo":true,
     "nivel":3
 
 }
